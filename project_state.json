@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 5,
+  "projectStateVersion": 9,
   "summary": "A platform where small businesses, companies, or brands can sign up for an advertising program that distributes branded water bottles in targeted areas. The concept combines brand advertising with community goodwill (helping people with clean water), building customer trust for the advertisers.",
   "architectural_notes": [],
   "known_issues": [],
@@ -61,6 +61,22 @@
         "REQ-8"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-add-the-text-by-danish-siddiqui-as-a-subtitle-or-attribution-line-directly-beneath-the-main-headline-in-the-herosection-component-on-the-landing-page",
+      "title": "Add the text 'By Danish Siddiqui' as a subtitle or attribution line directly beneath the main headline in the HeroSection component on the landing page.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-warm-earthy-color-theme-teals-warm-sand-soft-greens-across-the-entire-app-with-a-water-inspired-blue-palette-update-all-css-custom-properties-in-frontend-src-index-css-and-frontend-index-css-to-use-clear-vivid-water-blue-tones-e-g-sky-blue-ocean-blue-deep-aqua-light-azure-update-frontend-tailwind-config-js-to-replace-all-custom-oklch-color-values-with-corresponding-water-blue-equivalents-ensure-primary-buttons-accent-colors-backgrounds-gradients-section-highlights-stat-cards-and-any-colored-ui-elements-all-reflect-the-new-blue-water-theme-consistently-across-the-landing-page-sign-up-page-and-dashboard",
+      "title": "Replace the current warm/earthy color theme (teals, warm sand, soft greens) across the entire app with a water-inspired blue palette. Update all CSS custom properties in `frontend/src/index.css` and `frontend/index.css` to use clear, vivid water-blue tones (e.g., sky blue, ocean blue, deep aqua, light azure). Update `frontend/tailwind.config.js` to replace all custom OKLCH color values with corresponding water-blue equivalents. Ensure primary buttons, accent colors, backgrounds, gradients, section highlights, stat cards, and any colored UI elements all reflect the new blue water theme consistently across the landing page, sign-up page, and dashboard.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -100,6 +116,18 @@
       "reqIds": [
         "REQ-7"
       ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add 'By Danish Siddiqui' text in the heading/hero section of the landing page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Replace the theme color with a water-blue color scheme throughout the app",
+      "reqIds": [],
       "status": "pending"
     }
   ],

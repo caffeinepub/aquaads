@@ -3,9 +3,9 @@ import Map "mo:core/Map";
 import Order "mo:core/Order";
 import Text "mo:core/Text";
 import Time "mo:core/Time";
-import Migration "migration";
 
-(with migration = Migration.run)
+
+
 actor {
   type BusinessType = {
     #smallBusiness;

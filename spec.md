@@ -1,12 +1,12 @@
 # Specification
 
 ## Summary
-**Goal:** Add branding customization options for advertisers, allowing them to personalize their campaign appearance with a logo URL, brand color, and tagline.
+**Goal:** Replace the current warm/earthy color theme with a water-inspired blue palette across the entire AquaAds application.
 
 **Planned changes:**
-- Add a customization panel/settings section where advertisers can input a brand logo URL (with live preview), select a primary brand color via color picker or hex input, and enter a custom tagline (max 100 characters)
-- Extend the backend `RegisteredBusiness` type with optional fields: `logoUrl`, `brandColor`, and `tagline`
-- Update `registerBusiness` to accept and persist the new optional fields, and ensure `getAllBusinesses` returns them
-- Update the admin dashboard `BusinessTable` to display a logo thumbnail, brand color swatch, and tagline alongside existing columns, with graceful placeholders for missing values
+- Update CSS custom properties in both `frontend/src/index.css` and `frontend/index.css` to use water-blue tones (sky blue, ocean blue, deep aqua, light azure)
+- Update `frontend/tailwind.config.js` to replace all custom color values with water-blue equivalents
+- Apply the new blue palette consistently to primary buttons, accent colors, backgrounds, gradients, stat cards, and all colored UI elements
+- Ensure the landing page, sign-up page, and dashboard all reflect the new water-blue theme
 
-**User-visible outcome:** Advertisers can customize their campaign profile with a logo, brand color, and tagline during sign-up or via a settings page, and admins can see these branding details in the business dashboard table.
+**User-visible outcome:** The entire app displays a cohesive water-blue color scheme replacing all warm/earthy tones, with legible text contrast maintained throughout.

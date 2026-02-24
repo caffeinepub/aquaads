@@ -22,11 +22,15 @@ export default function HeroSection() {
               Advertising with Purpose
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-tight tracking-tight mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-tight tracking-tight mb-3">
               Advertise Your Brand.{' '}
               <span className="text-primary">Hydrate</span>{' '}
               Your Community.
             </h1>
+
+            <p className="text-sm font-medium text-muted-foreground mb-6 tracking-wide">
+              By Danish Siddiqui
+            </p>
 
             <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
               Put your brand on water bottles distributed in your target area. Every bottle is a conversation starter — and a genuine act of community care that builds lasting trust.

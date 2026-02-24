@@ -1,56 +1,36 @@
 {
   "kind": "implementation_plan",
   "version": "1.0",
-  "title": "Add customization options for branding and campaign appearance",
+  "title": "Replace theme color with water-blue color scheme",
   "requirements": [
     {
-      "id": "REQ-6",
-      "summary": "Add a customization panel where advertisers can personalize their campaign appearance with brand logo URL, primary brand color, and custom tagline",
+      "id": "REQ-10",
+      "summary": "Replace the current warm/earthy color theme with a water-inspired blue palette across the entire app",
       "acceptanceCriteria": [
-        "A customization form or panel is accessible from the sign-up flow or a dedicated settings page",
-        "Users can input a brand logo URL and see a live preview",
-        "Users can select or input a primary brand color using a color picker or hex input",
-        "Users can enter a custom tagline/slogan (max 100 characters)",
-        "Customization data (logo URL, brand color, tagline) is stored alongside the business registration record in the backend",
-        "Stored customization fields are displayed in the admin dashboard's business table or detail view"
+        "All primary brand colors throughout the app are water-blue shades (e.g., sky blue, ocean blue, aqua) — no warm sand, soft green, or earthy tones remain as primary colors.",
+        "CSS custom properties in both index.css files are updated to OKLCH or hex water-blue values.",
+        "Tailwind config custom colors reflect the new blue palette.",
+        "CTA buttons, links, highlights, and icon accents use the new water-blue color.",
+        "The landing page hero, how-it-works section, and benefits section all use the blue theme.",
+        "The sign-up page and dashboard stat cards and table headers reflect the blue theme.",
+        "Text remains legible with sufficient contrast against all new blue backgrounds.",
+        "Light and dark theme variants (if applicable) are both updated."
       ],
       "file_operations": [
         {
-          "path": "frontend/src/components/BusinessRegistrationForm.tsx",
+          "path": "frontend/src/index.css",
           "operation": "modify",
-          "description": "Add three new form fields to the registration form: logoUrl (text input with live preview), brandColor (color picker or hex input), and tagline (text input with 100-character limit). Include client-side validation for URL format and character limits. Wire these fields into the form state and pass them to the useRegisterBusiness hook when submitting."
+          "description": "Update all CSS custom properties to use water-blue OKLCH color values. Replace the current warm/earthy palette (teals, warm sand, soft greens) with clear, vivid water-blue tones (sky blue, ocean blue, deep aqua, light azure). Update both light and dark theme variants for --background, --foreground, --primary, --primary-foreground, --secondary, --secondary-foreground, --accent, --accent-foreground, --muted, --muted-foreground, --card, --card-foreground, --border, --input, and --ring to ensure consistent water-blue theming throughout the app with sufficient contrast for text legibility."
         },
         {
-          "path": "frontend/src/hooks/useQueries.ts",
+          "path": "frontend/index.css",
           "operation": "modify",
-          "description": "Update the registerBusiness mutation to accept the three new optional fields (logoUrl, brandColor, tagline) and pass them to the backend registerBusiness method. Ensure the mutation payload matches the backend interface signature with null for empty optional fields."
+          "description": "Update all CSS custom properties to use water-blue OKLCH color values. Replace the current warm/earthy palette with water-inspired blue tones. Update both light and dark theme variants for --background, --foreground, --primary, --primary-foreground, --secondary, --secondary-foreground, --accent, --accent-foreground, --muted, --muted-foreground, --card, --card-foreground, --border, --input, and --ring to match the new water-blue color scheme and ensure consistency with frontend/src/index.css."
         },
         {
-          "path": "frontend/src/components/BrandCustomizationPreview.tsx",
-          "operation": "create",
-          "description": "Create a reusable preview component that displays a live preview card showing the brand logo (if URL provided), brand color swatch, and tagline. This component accepts logoUrl, brandColor, and tagline as props and renders a styled preview matching the campaign profile aesthetic. Handle missing values gracefully with placeholders."
-        },
-        {
-          "path": "frontend/src/pages/SignUpPage.tsx",
+          "path": "frontend/tailwind.config.js",
           "operation": "modify",
-          "description": "Wire the BrandCustomizationPreview component into the sign-up page layout, positioning it in the sticky left panel below or replacing part of the existing perks content to show a live preview as users fill out the customization fields."
-        }
-      ]
-    },
-    {
-      "id": "REQ-8",
-      "summary": "Display each business's customization details (logo, brand color swatch, tagline) in the admin dashboard's BusinessTable component",
-      "acceptanceCriteria": [
-        "BusinessTable shows a brand color swatch column",
-        "BusinessTable shows the tagline if provided",
-        "BusinessTable shows a small logo thumbnail if a logo URL is provided",
-        "Columns gracefully handle missing/empty customization values with a placeholder or dash"
-      ],
-      "file_operations": [
-        {
-          "path": "frontend/src/components/BusinessTable.tsx",
-          "operation": "modify",
-          "description": "Add three new columns to the BusinessTable: a Logo column displaying a small thumbnail image from logoUrl (with fallback placeholder for missing values), a Brand Color column showing a small colored swatch from brandColor (with dash for empty), and a Tagline column displaying the tagline text (with dash for empty). Ensure the table remains responsive and columns handle null/undefined values gracefully."
+          "description": "Replace all custom OKLCH color values in the theme.extend.colors configuration with corresponding water-blue equivalents. Update oklch values for background, foreground, card, cardForeground, popover, popoverForeground, primary, primaryForeground, secondary, secondaryForeground, muted, mutedForeground, accent, accentForeground, destructive, destructiveForeground, border, input, ring, and chart color scales to reflect the new water-blue palette (e.g., sky blue, ocean blue, deep aqua, light azure) ensuring visual consistency across all Tailwind utility classes used in components."
         }
       ]
     }
