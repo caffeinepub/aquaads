@@ -1,0 +1,72 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T21:37:13.460Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-6",
+        "summary": "Add a customization panel or settings section where advertisers can personalize their campaign appearance, including uploading or entering a brand logo URL, selecting a primary brand color, and providing a custom tagline or slogan that appears on their campaign profile.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BusinessRegistrationForm.tsx",
+          "frontend/src/hooks/useQueries.ts",
+          "frontend/src/components/BrandCustomizationPreview.tsx",
+          "frontend/src/pages/SignUpPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BusinessRegistrationForm.tsx",
+          "frontend/src/hooks/useQueries.ts",
+          "frontend/src/components/BrandCustomizationPreview.tsx",
+          "frontend/src/pages/SignUpPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Extend the backend RegisteredBusiness type to include optional customization fields: logoUrl (Text), brandColor (Text), and tagline (Text). Update registerBusiness to accept and persist these fields, and ensure getAllBusinesses returns them.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Display each business's customization details (logo, brand color swatch, tagline) in the admin dashboard's BusinessTable component alongside existing columns.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BusinessTable.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BusinessTable.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/BrandCustomizationPreview.tsx",
+    "frontend/src/components/BusinessRegistrationForm.tsx",
+    "frontend/src/components/BusinessTable.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/pages/SignUpPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

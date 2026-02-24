@@ -1,0 +1,81 @@
+{
+  "kind": "build_request",
+  "title": "Add customization options for branding and campaign appearance",
+  "projectName": "AquaAds",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Add a customization panel or settings section where advertisers can personalize their campaign appearance, including uploading or entering a brand logo URL, selecting a primary brand color, and providing a custom tagline or slogan that appears on their campaign profile.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "can i coustomize it ?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A customization form or panel is accessible from the sign-up flow or a dedicated settings page",
+        "Users can input a brand logo URL and see a live preview",
+        "Users can select or input a primary brand color using a color picker or hex input",
+        "Users can enter a custom tagline/slogan (max 100 characters)",
+        "Customization data (logo URL, brand color, tagline) is stored alongside the business registration record in the backend",
+        "Stored customization fields are displayed in the admin dashboard's business table or detail view"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Extend the backend RegisteredBusiness type to include optional customization fields: logoUrl (Text), brandColor (Text), and tagline (Text). Update registerBusiness to accept and persist these fields, and ensure getAllBusinesses returns them.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "can i coustomize it ?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "RegisteredBusiness type includes logoUrl, brandColor, and tagline as optional Text fields",
+        "registerBusiness endpoint accepts the new optional fields without breaking existing registrations",
+        "getAllBusinesses returns the new fields for all records"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Display each business's customization details (logo, brand color swatch, tagline) in the admin dashboard's BusinessTable component alongside existing columns.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "can i coustomize it ?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "BusinessTable shows a brand color swatch column",
+        "BusinessTable shows the tagline if provided",
+        "BusinessTable shows a small logo thumbnail if a logo URL is provided",
+        "Columns gracefully handle missing/empty customization values with a placeholder or dash"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not break or change any existing registration fields or backend data already stored",
+    "All new backend fields must be optional to maintain backward compatibility with previously registered businesses",
+    "Do not edit files listed in frontend.immutablePaths"
+  ],
+  "nonGoals": [
+    "Full white-label theming of the entire app per business",
+    "File upload functionality for logos (URL input only)",
+    "Per-campaign A/B testing or advanced branding analytics",
+    "Changing the overall app visual theme established in the existing features"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

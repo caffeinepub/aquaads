@@ -1,0 +1,17 @@
+{
+  "frontend/src/App.tsx": "Main app component that sets up TanStack Router with three routes (/, /signup, /dashboard) wrapped in a shared Layout component.",
+  "frontend/src/components/Layout.tsx": "Persistent shell component with a sticky header (logo + nav links + CTA), page outlet, and footer with attribution and caffeine.ai link.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with headline, subheadline, community stats badges, dual CTA buttons, and the hero banner image with a floating stat card.",
+  "frontend/src/components/HowItWorksSection.tsx": "Four-step visual process section (Sign Up → Choose Area → We Distribute → Build Trust) with icons and step connectors.",
+  "frontend/src/components/BenefitsSection.tsx": "Six-benefit grid section highlighting brand visibility, community goodwill, trust, targeting, sustainability, and affordability, plus a primary CTA banner.",
+  "frontend/src/components/BusinessRegistrationForm.tsx": "Controlled registration form extended with three optional brand customization fields (logo URL with URL validation, brand color with color picker + preset swatches, tagline with 100-char counter); notifies parent via `onFormDataChange` callback for live preview updates.",
+  "frontend/src/components/DashboardStats.tsx": "Three-card stats summary component computing total businesses, total bottles committed, and distinct areas from the businesses array.",
+  "frontend/src/components/BusinessTable.tsx": "Responsive shadcn Table displaying all registered businesses with added Logo thumbnail, Brand Color swatch, and Tagline columns alongside existing fields; all new columns handle null/undefined values gracefully with a dash placeholder.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all businesses and registering a new business; updated `RegisterBusinessParams` to include optional `logoUrl`, `brandColor`, and `tagline` fields, passing them (or null) to the backend `registerBusiness` method.",
+  "frontend/src/pages/LandingPage.tsx": "Landing page composing HeroSection, HowItWorksSection, and BenefitsSection into a full marketing page.",
+  "frontend/src/pages/SignUpPage.tsx": "Sign-up page with a sticky left panel (illustration, perks list, and live `BrandCustomizationPreview`) and the `BusinessRegistrationForm` card on the right; manages preview state and passes it down to both components.",
+  "frontend/src/pages/DashboardPage.tsx": "Admin dashboard page with loading skeletons, DashboardStats, BusinessTable, refresh button, and error handling.",
+  "frontend/src/index.css": "Global styles with a teal/sand/green OKLCH color system, Plus Jakarta Sans display font, Inter body font, and hero gradient utility.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Inter + Plus Jakarta Sans), success color token, refined border radii, and shadow scale.",
+  "frontend/src/components/BrandCustomizationPreview.tsx": "New reusable live-preview card component that renders a styled bottle-label mockup showing the brand logo (with fallback), brand color swatch, business name, and tagline based on props; handles all missing/empty values gracefully with placeholders."
+}

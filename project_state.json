@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "A platform where small businesses, companies, or brands can sign up for an advertising program that distributes branded water bottles in targeted areas. The concept combines brand advertising with community goodwill (helping people with clean water), building customer trust for the advertisers.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-compelling-landing-page-that-explains-the-water-bottle-advertising-program-businesses-advertise-their-brand-on-distributed-water-bottles-in-targeted-areas-simultaneously-helping-communities-with-clean-water-access-the-page-should-include-a-hero-section-how-it-works-steps-benefits-section-brand-visibility-community-goodwill-and-a-call-to-action-to-sign-up",
+      "title": "Create a compelling landing page that explains the water bottle advertising program: businesses advertise their brand on distributed water bottles in targeted areas, simultaneously helping communities with clean water access. The page should include a hero section, how-it-works steps, benefits section (brand visibility + community goodwill), and a call-to-action to sign up.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-business-brand-registration-form-that-collects-business-name-contact-person-name-email-address-phone-number-business-type-small-business-startup-brand-other-and-a-brief-description-of-their-advertising-goal-on-submission-store-the-registration-in-the-backend",
+      "title": "Build a business/brand registration form that collects: business name, contact person name, email address, phone number, business type (small business, startup, brand, other), and a brief description of their advertising goal. On submission, store the registration in the backend.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-area-location-targeting-selector-in-the-sign-up-flow-where-advertisers-can-specify-the-city-or-region-where-they-want-water-bottles-to-be-distributed-along-with-an-estimated-quantity-of-bottles-per-campaign",
+      "title": "Add an area/location targeting selector in the sign-up flow where advertisers can specify the city or region where they want water bottles to be distributed, along with an estimated quantity of bottles per campaign.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-simple-admin-campaign-dashboard-page-that-lists-all-registered-businesses-with-their-submitted-details-name-area-quantity-date-registered-and-shows-aggregate-stats-total-registered-businesses-total-bottles-committed-and-total-areas-covered",
+      "title": "Create a simple admin/campaign dashboard page that lists all registered businesses with their submitted details (name, area, quantity, date registered) and shows aggregate stats: total registered businesses, total bottles committed, and total areas covered.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-warm-community-focused-visual-theme-across-the-entire-app-using-clean-typography-earthy-and-fresh-tones-e-g-teal-warm-sand-soft-green-water-inspired-design-elements-and-approachable-layout-the-design-should-feel-trustworthy-uplifting-and-accessible-to-small-business-owners",
+      "title": "Apply a warm, community-focused visual theme across the entire app using clean typography, earthy and fresh tones (e.g., teal, warm sand, soft green), water-inspired design elements, and approachable layout. The design should feel trustworthy, uplifting, and accessible to small business owners.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-customization-panel-or-settings-section-where-advertisers-can-personalize-their-campaign-appearance-including-uploading-or-entering-a-brand-logo-url-selecting-a-primary-brand-color-and-providing-a-custom-tagline-or-slogan-that-appears-on-their-campaign-profile",
+      "title": "Add a customization panel or settings section where advertisers can personalize their campaign appearance, including uploading or entering a brand logo URL, selecting a primary brand color, and providing a custom tagline or slogan that appears on their campaign profile.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-each-business-s-customization-details-logo-brand-color-swatch-tagline-in-the-admin-dashboard-s-businesstable-component-alongside-existing-columns",
+      "title": "Display each business's customization details (logo, brand color swatch, tagline) in the admin dashboard's BusinessTable component alongside existing columns.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page for businesses to sign up for the water bottle advertising program",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Business/brand registration and onboarding flow for the advertising program",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Area/location targeting feature so advertisers can select where water bottles will be distributed",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Dashboard showing campaign impact metrics (bottles distributed, reach, community impact)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Customization options for the landing page or campaign (colors, branding, content)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Extend the backend RegisteredBusiness type to include optional customization fields: logoUrl (Text), brandColor (Text), and tagline (Text). Update registerBusiness to accept and persist these fields, and ensure getAllBusinesses returns them.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AquaAds",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

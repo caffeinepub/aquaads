@@ -1,0 +1,58 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add customization options for branding and campaign appearance",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Add a customization panel where advertisers can personalize their campaign appearance with brand logo URL, primary brand color, and custom tagline",
+      "acceptanceCriteria": [
+        "A customization form or panel is accessible from the sign-up flow or a dedicated settings page",
+        "Users can input a brand logo URL and see a live preview",
+        "Users can select or input a primary brand color using a color picker or hex input",
+        "Users can enter a custom tagline/slogan (max 100 characters)",
+        "Customization data (logo URL, brand color, tagline) is stored alongside the business registration record in the backend",
+        "Stored customization fields are displayed in the admin dashboard's business table or detail view"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BusinessRegistrationForm.tsx",
+          "operation": "modify",
+          "description": "Add three new form fields to the registration form: logoUrl (text input with live preview), brandColor (color picker or hex input), and tagline (text input with 100-character limit). Include client-side validation for URL format and character limits. Wire these fields into the form state and pass them to the useRegisterBusiness hook when submitting."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Update the registerBusiness mutation to accept the three new optional fields (logoUrl, brandColor, tagline) and pass them to the backend registerBusiness method. Ensure the mutation payload matches the backend interface signature with null for empty optional fields."
+        },
+        {
+          "path": "frontend/src/components/BrandCustomizationPreview.tsx",
+          "operation": "create",
+          "description": "Create a reusable preview component that displays a live preview card showing the brand logo (if URL provided), brand color swatch, and tagline. This component accepts logoUrl, brandColor, and tagline as props and renders a styled preview matching the campaign profile aesthetic. Handle missing values gracefully with placeholders."
+        },
+        {
+          "path": "frontend/src/pages/SignUpPage.tsx",
+          "operation": "modify",
+          "description": "Wire the BrandCustomizationPreview component into the sign-up page layout, positioning it in the sticky left panel below or replacing part of the existing perks content to show a live preview as users fill out the customization fields."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Display each business's customization details (logo, brand color swatch, tagline) in the admin dashboard's BusinessTable component",
+      "acceptanceCriteria": [
+        "BusinessTable shows a brand color swatch column",
+        "BusinessTable shows the tagline if provided",
+        "BusinessTable shows a small logo thumbnail if a logo URL is provided",
+        "Columns gracefully handle missing/empty customization values with a placeholder or dash"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BusinessTable.tsx",
+          "operation": "modify",
+          "description": "Add three new columns to the BusinessTable: a Logo column displaying a small thumbnail image from logoUrl (with fallback placeholder for missing values), a Brand Color column showing a small colored swatch from brandColor (with dash for empty), and a Tagline column displaying the tagline text (with dash for empty). Ensure the table remains responsive and columns handle null/undefined values gracefully."
+        }
+      ]
+    }
+  ]
+}
